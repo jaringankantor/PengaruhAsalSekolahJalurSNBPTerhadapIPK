@@ -1,0 +1,65 @@
+# Operating system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100/
+.Trashes/
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor and IDE settings
+.vscode/
+.idea/
+.fleet/
+.zed/
+.vs/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# Editor swap and backup files
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+*.temp
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+venv-windows/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Excel datasets and generated spreadsheets
+*.xls
+*.xlsx
+*.xlsm
+*.xlsb
+~$*.xls*
